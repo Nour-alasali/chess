@@ -1,6 +1,7 @@
 # Transformer Chess Player
 
 **Student:** Nour Alassali
+
 **Course:** INFOMTALC2026 – Midterm Assignment  
 
 ## Overview
